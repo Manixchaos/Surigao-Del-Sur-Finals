@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Food and Delicacies - Surigao del Sur</title>
+    <link rel="stylesheet" type="text/css" href="./css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg header py-3">
+    <img src="./images/logo.png" alt="Logo" style="height: 130px;">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="d-flex flex-wrap gap-2 ms-auto align-items-center">
+                <a href="index.html" class="nav-btn">Home</a>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>ABOUT</option>
+                    <option value="about-location.html">Location</option>
+                    <option value="about-history.html">History</option>
+                    <option value="about-attractions.html">Known Attractions</option>
+                    <option value="about-culture.html">Culture & Traditions</option>
+                    <option value="about-why-visit.html">Why Visit</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>DESTINATIONS</option>
+                    <option value="destinations.html">All Destinations</option>
+                    <option value="natural_wonders.html">Natural Wonders</option>
+                    <option value="beaches.html">Beaches & Islands</option>
+                    <option value="inland.html">Inland Attractions</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FESTIVALS</option>
+                    <option value="festivals.html">All Festivals</option>
+                    <option value="festival-kaliga.html">Kaliga Festival</option>
+                    <option value="festival-sirong.html">Sirong Festival</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FOOD</option>
+                    <option value="food.html">All Delicacies</option>
+                    <option value="food-kinilaw.html">Kinilaw</option>
+                    <option value="food-sinuglaw.html">Sinuglaw</option>
+                    <option value="food-sayongsong.html">Sayongsong</option>
+                    <option value="food-seafood.html">Fresh Seafood</option>
+                </select>
+                <a href="gallery.html" class="nav-btn">Gallery</a>
+                <a href="inquiry.html" class="nav-btn">Inquiry</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-title-banner py-4">
+    <div class="container">
+        <h1 class="fw-bold mb-0">Food, Cuisine, and Local Delicacies</h1>
+        <p class="mb-0">Taste the flavors of Surigao del Sur</p>
+    </div>
+</div>
+
+<main class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card h-100">
+                <img src="./images/kinilaw.jpg" class="card-img-top" alt="Kinilaw">
+                <div class="card-body">
+                    <h5 style="color:#218af2;">Kinilaw</h5>
+                    <p class="small">Fresh raw fish ceviche cured in vinegar and citrus, mixed with ginger, onions, and chili.</p>
+                    <p class="small"><strong>Where to try:</strong> Coastal restaurants and local eateries across the province</p>
+                    <a href="food-kinilaw.html" class="btn-brand btn-sm">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card h-100">
+                <img src="./images/sinuglaw.jpg" class="card-img-top" alt="Sinuglaw">
+                <div class="card-body">
+                    <h5 style="color:#218af2;">Sinuglaw</h5>
+                    <p class="small">A combination of grilled pork (sinugba) and fish ceviche (kinilaw) in one delicious dish.</p>
+                    <p class="small"><strong>Where to try:</strong> Restaurants in Tandag City and Hinatuan</p>
+                    <a href="food-sinuglaw.html" class="btn-brand btn-sm">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card h-100">
+                <img src="./images/sayongsong.avif" class="card-img-top" alt="Sayongsong">
+                <div class="card-body">
+                    <h5 style="color:#218af2;">Sayongsong</h5>
+                    <p class="small">A traditional Surigaonon delicacy made from glutinous rice, coconut milk, and brown sugar.</p>
+                    <p class="small"><strong>Where to try:</strong> Public markets and local bakeries</p>
+                    <a href="food-sayongsong.html" class="btn-brand btn-sm">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card food-card h-100">
+                <img src="./images/kinilaw.jpg" class="card-img-top" alt="Fresh Seafood">
+                <div class="card-body">
+                    <h5 style="color:#218af2;">Fresh Seafood</h5>
+                    <p class="small">Daily catch from the Pacific Ocean including tuna, crab, shrimp, and various reef fish.</p>
+                    <p class="small"><strong>Where to try:</strong> Coastal restaurants in Hinatuan, Bislig, and Tandag</p>
+                    <a href="food-seafood.html" class="btn-brand btn-sm">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>SURIGAO DEL SUR | 2026</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

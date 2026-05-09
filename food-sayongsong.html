@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sayongsong - Surigao del Sur</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg py-3">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="index.html"><img src="./images/logo.png" alt="Logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="d-flex flex-wrap gap-2 ms-auto align-items-center">
+                <a href="index.html" class="nav-btn">Home</a>
+                <select class="nav-select" onchange="location=this.value"><option selected disabled>ABOUT</option><option value="about-location.html">Location</option><option value="about-history.html">History</option><option value="about-attractions.html">Known Attractions</option><option value="about-culture.html">Culture & Traditions</option><option value="about-why-visit.html">Why Visit</option></select>
+                <select class="nav-select" onchange="location=this.value"><option selected disabled>DESTINATIONS</option><option value="destinations.html">All Destinations</option><option value="destination-enchanted-river.html">Enchanted River</option><option value="destination-tinuyan-falls.html">Tinuy-an Falls</option><option value="destination-britania-islands.html">Britania Islands</option><option value="destination-cagwait-beach.html">Cagwait Beach</option><option value="destination-laswitan-lagoon.html">Laswitan Lagoon</option><option value="destination-hinatuan.html">Hinatuan</option></select>
+                <select class="nav-select" onchange="location=this.value"><option selected disabled>FESTIVALS</option><option value="festivals.html">All Festivals</option><option value="festival-kaliga.html">Ka'liga Tu Sur</option><option value="festival-sirong.html">Sirong Festival</option></select>
+                <select class="nav-select" onchange="location=this.value"><option selected disabled>FOOD</option><option value="food.html">All Delicacies</option><option value="food-kinilaw.html">Kinilaw</option><option value="food-sinuglaw.html">Sinuglaw</option><option value="food-sayongsong.html">Sayongsong</option><option value="food-seafood.html">Fresh Seafood</option></select>
+                <a href="gallery.html" class="nav-btn">Gallery</a>
+                <a href="inquiry.html" class="nav-btn">Inquiry</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-title-banner py-4">
+    <div class="container"><h1 class="fw-bold mb-0">Sayongsong</h1><p class="mb-0">Food and Local Delicacies</p></div>
+</div>
+
+<main class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-5">
+            <video autoplay loop muted playsinline class="img-fluid rounded mb-3 w-100" style="height:250px; object-fit:cover;">
+                <source src="./videos/food.mp4" type="video/mp4">
+            </video>
+            <img src="./images/kinilaw.jpg" alt="Local Food" class="img-fluid rounded w-100" style="height:250px; object-fit:cover;">
+        </div>
+        <div class="col-lg-7">
+            <h2 style="color:#218af2; font-weight:700;">Sayongsong</h2>
+            <h5 class="mt-4" style="color:#218af2;">Description</h5>
+            <p class="lh-lg">Sayongsong is a traditional Surigaonon delicacy that holds a special place in the culinary heritage of the province. It is a type of kakanin (rice cake) made from glutinous rice, coconut milk, and brown sugar, steamed to perfection in banana leaves. The result is a sweet, sticky, and aromatic treat that is distinctly Surigaonon.</p>
+            <h5 class="mt-4" style="color:#218af2;">Where to Try It</h5>
+            <p>Sayongsong can be found in public markets throughout Surigao del Sur, particularly in Tandag City's central market. Local bakeries and street vendors also sell this delicacy. It is commonly prepared during fiestas, festivals, and special occasions as a symbol of Surigaonon hospitality.</p>
+            <a href="food.html" class="btn-brand-outline mt-3" style="border:2px solid #218af2; color:#218af2; padding:10px 28px; border-radius:50px; text-decoration:none;">← Back to Food & Delicacies</a>
+        </div>
+    </div>
+</main>
+
+<footer>SURIGAO DEL SUR | 2026</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

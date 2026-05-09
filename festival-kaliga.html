@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ka'liga Tu Sur Festival - Surigao del Sur</title>
+    <link rel="stylesheet" type="text/css" href="./css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg header py-3">
+    <img src="./images/logo.png" alt="Logo" style="height: 130px;">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="d-flex flex-wrap gap-2 ms-auto align-items-center">
+                <a href="index.html" class="nav-btn">Home</a>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>ABOUT</option>
+                    <option value="about-location.html">Location</option>
+                    <option value="about-history.html">History</option>
+                    <option value="about-attractions.html">Known Attractions</option>
+                    <option value="about-culture.html">Culture & Traditions</option>
+                    <option value="about-why-visit.html">Why Visit</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>DESTINATIONS</option>
+                    <option value="destinations.html">All Destinations</option>
+                    <option value="natural_wonders.html">Natural Wonders</option>
+                    <option value="beaches.html">Beaches & Islands</option>
+                    <option value="inland.html">Inland Attractions</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FESTIVALS</option>
+                    <option value="festivals.html">All Festivals</option>
+                    <option value="festival-kaliga.html">Kaliga Festival</option>
+                    <option value="festival-sirong.html">Sirong Festival</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FOOD</option>
+                    <option value="food.html">All Delicacies</option>
+                    <option value="food-kinilaw.html">Kinilaw</option>
+                    <option value="food-sinuglaw.html">Sinuglaw</option>
+                    <option value="food-sayongsong.html">Sayongsong</option>
+                    <option value="food-seafood.html">Fresh Seafood</option>
+                </select>
+                <a href="gallery.html" class="nav-btn">Gallery</a>
+                <a href="inquiry.html" class="nav-btn">Inquiry</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-title-banner py-4">
+    <div class="container">
+        <h1 class="fw-bold mb-0">Ka'liga Tu Sur Festival</h1>
+        <p class="mb-0">Festivals and Events</p>
+    </div>
+</div>
+
+<main class="container py-5">
+    <div class="row g-5">
+        <div class="col-lg-4">
+            <img src="./images/kaliga.jpg" alt="Kaliga Festival" class="img-fluid rounded mb-3 w-100" style="height:250px; object-fit:cover;">
+            <img src="./images/kaliguan.jpg" alt="Festival Celebration" class="img-fluid rounded w-100" style="height:250px; object-fit:cover;">
+        </div>
+        <div class="col-lg-8">
+            <h2 style="color:#218af2; font-weight:700;">Ka'liga Tu Sur Festival</h2>
+            <div class="key-fact-item mb-3"><strong>Location:</strong> Province-wide celebration held in Tandag City</div>
+            <div class="key-fact-item mb-3"><strong>Month Celebrated:</strong> June 19 (Province Founding Anniversary)</div>
+            <h5 class="mt-4" style="color:#218af2;">About the Festival</h5>
+            <p class="lh-lg">Ka'liga Tu Sur is the grand convergence of all local festivals from the 17 municipalities and 2 cities of Surigao del Sur, held every June 19 to mark the province's founding anniversary. The name comes from a Lumad term meaning "gathering of tribes to give thanks." It features a spectacular showcase of indigenous dances, rituals, songs, and live music from across the province.</p>
+            <h5 class="mt-4" style="color:#218af2;">Festival Highlights</h5>
+            <ul><li>Grand parade of all municipalities and cities</li><li>Indigenous dance and ritual performances</li><li>Traditional music and cultural presentations</li><li>Trade fairs showcasing local products</li><li>Street dancing competitions</li><li>Food festivals featuring provincial cuisine</li></ul>
+            <h5 class="mt-4" style="color:#218af2;">What to Expect</h5>
+            <p>Visitors can expect a day-long celebration filled with color, music, and cultural pride. The streets of Tandag come alive with performers in traditional attire representing the diverse indigenous communities of the province. It's the single best opportunity to experience the complete cultural heritage of Surigao del Sur in one grand event.</p>
+            <a href="festivals.html" class="btn-brand-outline mt-3" style="border:2px solid #218af2; color:#218af2; padding:10px 28px; border-radius:50px; text-decoration:none;">← Back to Festivals</a>
+        </div>
+    </div>
+</main>
+
+<footer>SURIGAO DEL SUR | 2026</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

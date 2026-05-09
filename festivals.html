@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Festivals and Events - Surigao del Sur</title>
+    <link rel="stylesheet" type="text/css" href="./css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg header py-3">
+    <img src="./images/logo.png" alt="Logo" style="height: 130px;">
+    <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <div class="d-flex flex-wrap gap-2 ms-auto align-items-center">
+                <a href="index.html" class="nav-btn">Home</a>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>ABOUT</option>
+                    <option value="about-location.html">Location</option>
+                    <option value="about-history.html">History</option>
+                    <option value="about-attractions.html">Known Attractions</option>
+                    <option value="about-culture.html">Culture & Traditions</option>
+                    <option value="about-why-visit.html">Why Visit</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>DESTINATIONS</option>
+                    <option value="destinations.html">All Destinations</option>
+                    <option value="natural_wonders.html">Natural Wonders</option>
+                    <option value="beaches.html">Beaches & Islands</option>
+                    <option value="inland.html">Inland Attractions</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FESTIVALS</option>
+                    <option value="festivals.html">All Festivals</option>
+                    <option value="festival-kaliga.html">Kaliga Festival</option>
+                    <option value="festival-sirong.html">Sirong Festival</option>
+                </select>
+                <select class="nav-select" onchange="location = this.value;">
+                    <option value="#" selected disabled>FOOD</option>
+                    <option value="food.html">All Delicacies</option>
+                    <option value="food-kinilaw.html">Kinilaw</option>
+                    <option value="food-sinuglaw.html">Sinuglaw</option>
+                    <option value="food-sayongsong.html">Sayongsong</option>
+                    <option value="food-seafood.html">Fresh Seafood</option>
+                </select>
+                <a href="gallery.html" class="nav-btn">Gallery</a>
+                <a href="inquiry.html" class="nav-btn">Inquiry</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-title-banner py-4">
+    <div class="container">
+        <h1 class="fw-bold mb-0">Festivals and Events</h1>
+        <p class="mb-0">Experience the vibrant celebrations of Surigao del Sur</p>
+    </div>
+</div>
+
+<main class="container py-5">
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card festival-card h-100">
+                <img src="./images/kaliga.jpg" class="card-img-top" alt="Kaliga Festival" style="height:250px; object-fit:cover;">
+                <div class="card-body">
+                    <h4 style="color:#218af2;">Ka'liga Tu Sur Festival</h4>
+                    <p class="text-muted"><strong>📍 Location:</strong> Province-wide (held in Tandag City)</p>
+                    <p class="text-muted"><strong>📅 Month Celebrated:</strong> June 19</p>
+                    <p>The grand convergence of all local festivals from 17 municipalities and 2 cities, held every June 19 to mark the province's founding anniversary. Features spectacular indigenous dances, rituals, songs, and live music.</p>
+                    <a href="festival-kaliga.html" class="btn-brand">View Details</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card festival-card h-100">
+                <img src="./images/sirong.jpg" class="card-img-top" alt="Sirong Festival" style="height:250px; object-fit:cover;">
+                <div class="card-body">
+                    <h4 style="color:#218af2;">Sirong Festival</h4>
+                    <p class="text-muted"><strong>📍 Location:</strong> Cantilan</p>
+                    <p class="text-muted"><strong>📅 Month Celebrated:</strong> August 15</p>
+                    <p>A dramatic war dance festival depicting the early Christianization of the first Cantilangnons. Features traditional martial art of Escrima (Arnis) and the sacred chant Alabacion.</p>
+                    <a href="festival-sirong.html" class="btn-brand">View Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>SURIGAO DEL SUR | 2026</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
